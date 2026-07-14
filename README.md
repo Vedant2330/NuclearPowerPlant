@@ -126,3 +126,4 @@ Kola pilot basis using ~160 t H₂ / MW-year, ~20 kg H₂ / MWh, a ~40 % round-t
 reconversion efficiency, and IEA emission factors. Boundary dose figures sit in
 the natural background band (0.10–0.20 µSv/h). Sources are cited in the footer.
 # NuclearPowerPlant
+# NuclearPowerPlant
